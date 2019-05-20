@@ -8,4 +8,5 @@ Welcome to a BFD_analytics wiki!
 
 python / scapy code in progress to create N router, echo timing dataset, e.g.
 
-`epoch_timestamp, initiating_router, echoing_router`
+## timing dataset will look like this, and go here: ##
+`epoch_timestamp, initiating_router, echoing_router, delta_microseconds`
