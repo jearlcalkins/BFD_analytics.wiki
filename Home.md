@@ -5,6 +5,10 @@ after spending time, looking at this BFD echo pcap, can see why this traffic sta
   b. 00:07:0e:11:a4:b4
 in order to determine which is the BFD sent or the BFD echo packet
 
+if i were to request a lab or production BFD capture, would be careful of the BFD mode and the configuration used _echo_
+
+i don't think an _echo_ delta time calculation, would be too expensive, and this delta result could be pushed to a destination IP in a BFD UDP packet for a BIG DATA ANALYTICS machine to pick-up for analysis and storage use-cases
+ 
 # A TWO ROUTER BFD ECHO VIEW - wireshark view and download #
 
 [WIRESHARK view of a BFD echo packets](https://www.cloudshark.org/captures/ada0ef51d5f5)
