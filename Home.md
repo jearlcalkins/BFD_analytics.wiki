@@ -3,8 +3,8 @@ Welcome to a BFD_analytics wiki!
 after spending time, looking at this BFD echo pcap, can see why this traffic stays on the DATA PLANE.
 
 because the BFD transmit packet's SOURCE and DESTINATION IPs are the same, it's helpful to parse the two packets, recover the SOURCE and DESTINATION MACs in the ETHERNET frame with some code:
-  a. 00:16:46:8a:18:08
-  b. 00:07:0e:11:a4:b4
+1.   a. 00:16:46:8a:18:08
+2.   b. 00:07:0e:11:a4:b4
 in order to determine which is the BFD sent or the BFD echo packet.  will have some code out there, in the next day or two.
 
 if i were to request a lab or production BFD capture, would be careful of the BFD mode and the configuration used _echo_
