@@ -59,4 +59,4 @@ python / scapy code in progress to create N router, echo timing dataset, e.g.
 code is NOT yet out there
 
 ![JITTER VIEW OF DATA](https://github.com/jearlcalkins/BFD_analytics/blob/master/BFD-jitter.pdf)
-
+[[https://github.com/jearlcalkins/BFD_analytics/blob/master/BFD-jitter.pdf]]
