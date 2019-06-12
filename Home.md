@@ -27,6 +27,8 @@ python / scapy code in progress to create N router, echo timing dataset, e.g.
 
 [DELTA timing](https://github.com/jearlcalkins/BFD_analytics/blob/master/BFD_delta.pdf)
 
+[[https://github.com/jearlcalkins/BFD_analytics/blob/master/BFD_delta.pdf|alt=delta]]
+
 ## the timing dataset will look like this: ##
 
 `router_IP router_mac_sender router_mac_echoer ts delta jitter
