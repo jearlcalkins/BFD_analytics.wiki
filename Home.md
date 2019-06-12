@@ -27,6 +27,7 @@ python / scapy code in progress to create N router, echo timing dataset, e.g.
 [/blob/master/BFD_delta.pdf](LINK)
 
 [DELTA timing](https://github.com/jearlcalkins/BFD_analytics/blob/master/BFD_delta.pdf)
+[DELTA timing](images/BFD_delta.pdf)
 
 [[https://github.com/jearlcalkins/BFD_analytics/blob/master/BFD_delta.pdf|alt=delta]]
 
