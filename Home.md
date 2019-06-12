@@ -1,5 +1,6 @@
 Welcome to a BFD_analytics wiki!
 
+
 after spending time, looking at this BFD echo pcap, can see why this traffic stays on the DATA PLANE.
 
 because the BFD transmit packet's SOURCE and DESTINATION IPs are the same, it's helpful to parse the two packets, recover the SOURCE and DESTINATION MACs in the ETHERNET frame with some code:
