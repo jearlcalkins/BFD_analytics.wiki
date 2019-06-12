@@ -55,8 +55,6 @@ python / scapy code in progress to create N router, echo timing dataset, e.g.
 10.10.10.2 00:07:0e:11:a4:b4 00:16:46:8a:18:08 1393809720.850625 0.000009060 0.247869015
 10.10.10.1 00:16:46:8a:18:08 00:07:0e:11:a4:b4 1393809720.893558 0.000010967 0.244833946`
 
-## clone this wiki, when the python / scapy code is out there ##
-code is NOT yet out there
-
 ![JITTER VIEW OF DATA](https://github.com/jearlcalkins/BFD_analytics/blob/master/BFD-jitter.pdf)
+![JITTER](https://github.com/jearlcalkins/BFD_analytics/blob/master/BFD-jitter.pdf)
 [[https://github.com/jearlcalkins/BFD_analytics/blob/master/BFD-jitter.pdf]]
