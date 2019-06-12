@@ -21,8 +21,7 @@ i don't think an _echo_ delta time calculation, would be too expensive, and this
 
 python / scapy code in progress to create N router, echo timing dataset, e.g.
 
-![JITTA](https://github.com/jearlcalkins/BFD_analytics/blob/master/BFD-jitter.pdf)
-![[JITTA](https://github.com/jearlcalkins/BFD_analytics/blob/master/BFD-jitter.pdf)]
+[JITTA](https://github.com/jearlcalkins/BFD_analytics/blob/master/BFD-jitter.pdf)
 
 ## the timing dataset will look like this: ##
 
