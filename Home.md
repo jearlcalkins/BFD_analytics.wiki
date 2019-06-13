@@ -21,12 +21,12 @@ i don't think an _echo_ delta time calculation, would be too expensive, and this
 
 python / scapy code can be replicated, to create N router, echo timing dataset, e.g.
 
-# the DELTA dataset is the echo time, down and back timing #
+## the DELTA dataset is the echo time, down and back timing ##
 currently assuming this timing is a function of, DATA PLANE busy and the link busy, between the two routers
 
 ![DELTA](https://github.com/jearlcalkins/BFD_analytics/blob/master/images/BFD_delta.png)
 
-# the JITTER dataset is the measure of how periodic a router can send a BFD #
+## the JITTER dataset is the measure of how periodic a router can send a BFD ##
 currently assuming the inability to reliably send is a function of, DATA PLANE busy
 
 ![JITTER](https://github.com/jearlcalkins/BFD_analytics/blob/master/images/BFD_jitter.png)
