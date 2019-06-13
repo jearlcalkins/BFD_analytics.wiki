@@ -31,7 +31,7 @@ python / scapy code in progress to create N router, echo timing dataset, e.g.
 
 [DELTA timing](/jearlcalkins/BFD_analytics/images/BFD_delta.pdf)
 
-[[/images/BFD-jitter.pdf]]
+[[BFD_analytics/images/BFD-jitter.pdf]]
 
 ## the timing dataset will look like this: ##
 
