@@ -1,13 +1,11 @@
 Welcome to a BFD_analytics wiki!
 
+after spending time, looking at the BFD echo pcap referenced below, i can see why this traffic stays mostly on the DATA PLANE.
 
-after spending time, looking at this BFD echo pcap, can see why this traffic stays on the DATA PLANE.
-
+in regards to recovering BFD and BFD echo timing from a pcap ... 
 because the BFD transmit packet's SOURCE and DESTINATION IPs are the same, it's helpful to parse the two packets, recover the SOURCE and DESTINATION MACs in the ETHERNET frame with some code:
 1.   00:16:46:8a:18:08
 2.   00:07:0e:11:a4:b4
-
-in order to determine which is the BFD sent or the BFD echo packet.  will have some code out there, in the next day or two.
 
 if i were to request a lab or production BFD capture, would be careful of the BFD mode and the configuration used _echo_
 
@@ -26,8 +24,8 @@ currently assuming this timing is a function of, DATA PLANE busy and the link bu
 
 ![DELTA](https://github.com/jearlcalkins/BFD_analytics/blob/master/images/BFD_delta.png)
 
-## the JITTER dataset is the measure of how periodic a router can send a BFD ##
-currently assuming the inability to reliably send is a function of, DATA PLANE busy
+## the JITTER dataset is also a measure of how periodic a router can send a BFD ##
+currently assuming the inability to reliably send is a function of, DATA PLANE and link busy.  
 
 ![JITTER](https://github.com/jearlcalkins/BFD_analytics/blob/master/images/BFD_jitter.png)
 
