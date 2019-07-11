@@ -1,6 +1,6 @@
-Welcome to a BFD_analytics wiki!
+Welcome to a BFD_analytics wiki! ... these are notes
 
-after spending time, looking at the BFD echo pcap referenced below, i can see why this traffic stays mostly on the DATA PLANE.
+after spending time, looking at the BFD echo pcap referenced below, i can see why this traffic stays mostly on the DATA PLANE.  i don't think many CONTROL PLANE resources are used to execute the BFD protocol.
 
 in regards to recovering BFD and BFD echo timing from a pcap ... 
 because the BFD transmit packet's SOURCE and DESTINATION IPs are the same, it's helpful to parse the two packets, recover the SOURCE and DESTINATION MACs in the ETHERNET frame with some code:
